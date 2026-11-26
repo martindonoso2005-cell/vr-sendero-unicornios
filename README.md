@@ -1,4 +1,8 @@
 # Sendero de Unicornios VR
+**Asignatura:** Taller de Diseño de Interfaces (2026) | Universidad Adolfo Ibáñez  
+**Ejercicio:** Unidad 3 · Módulo 03: Realidad Virtual y Entornos Inmersivos 360° (A-Frame)  
+**Estudiante:** Martín Donoso  
+**Experiencia publicada:** https://martindonoso2005-cell.github.io/vr-sendero-unicornios/
 
 Entorno virtual 360° interactivo hecho con [A-Frame](https://aframe.io) 1.7. Cuatro panoramas equirectangulares (4096×2048) de un sendero con unicornios se proyectan sobre esferas:
 
